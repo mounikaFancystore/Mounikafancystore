@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mounika Fancy Store | Katedhan</title>
+    <style>
+        :root {
+            --primary: #d81b60;
+            --primary-dark: #ad1457;
+            --secondary: #f48fb1;
+            --text: #333333;
+            --light: #fff5f8;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text);
+            background-color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .action-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-call {
+            background-color: #2e7d32;
+            color: white;
+        }
+
+        .btn-nav {
+            background-color: #1565c0;
+            color: white;
+        }
+
+        .info-card {
+            background-color: var(--light);
+            border-left: 5px solid var(--primary);
+            padding: 1.5rem;
+            border-radius: 4px;
+            margin-bottom: 2.5rem;
+        }
+
+        .info-card h3 {
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+            font-size: 1.8rem;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary);
+            margin: 0.5rem auto 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            text-align: center;
+            background: white;
+        }
+
+        .card-img-placeholder {
+            background-color: var(--secondary);
+            color: white;
+            padding: 3rem 1rem;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .card h3 {
+            padding: 1rem 1rem 0.5rem;
+        }
+
+        .card p {
+            padding: 0 1rem 1.5rem;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            .action-buttons { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mounika Fancy Store</h1>
+        <p>Your Neighborhood Destination for Cosmetics, Bangles & Ladies' Accessories</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Quick Actions for Mobile Users -->
+        <div class="action-buttons">
+            <a href="tel:+918919400698" class="btn btn-call">📞 Call Store</a>
+            <a href="https://maps.google.com/?q=Mounika+fancy+store+Sri+Rama+Nagar+Katedhan" target="_blank" class="btn btn-nav">📍 Get Directions</a>
+        </div>
+
+        <!-- Store Timings & Location Info -->
+        <div class="info-card">
+            <h3>Store Information</h3>
+            <p><strong>🕒 Hours:</strong> 9:00 AM - 10:00 PM (Open Daily)</p>
+            <p><strong>📍 Address:</strong> Sri Rama Nagar, Katedhan, Hyderabad, Telangana 500077</p>
+        </div>
+
+        <h2 class="section-title">What We Offer</h2>
+        
+        <!-- Product Categories Grid -->
+        <div class="grid">
+            <div class="card">
+                <div class="card-img-placeholder" style="background: #e91e63;">✨ Bangles Collection</div>
+                <h3>Traditional & Metal Bangles</h3>
+                <p>Wide variety of matching bangles, bridal sets, and daily wear glass bangles.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-placeholder" style="background: #9c27b0;">💄 Branded Cosmetics</div>
+                <h3>Cosmetics & Beauty</h3>
+                <p>Quality skin care, makeup essentials, lipsticks, and daily grooming items.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-placeholder" style="background: #ff9800;">🎁 Gift Articles</div>
+                <h3>Gifts & Novelties</h3>
+                <p>Beautiful gift items, birthday novelties, toys, and custom seasonal festival decor.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-placeholder" style="background: #00bcd4;">🎀 Hair Accessories</div>
+                <h3>Hair & Styling</h3>
+                <p>Clips, hairbands, designer pins, and regular safety essentials for any style.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mounika Fancy Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
